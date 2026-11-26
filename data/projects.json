@@ -1,6 +1,20 @@
 [
   {
     "category": "中彰投",
+    "description": "咖啡廳後場/台中",
+    "id": "recFSqst4OSCeb4mj",
+    "images": [
+      "images/projects/recFSqst4OSCeb4mj-attisD9WHZCysV1y1-e64a10a27ac2.webp",
+      "images/projects/recFSqst4OSCeb4mj-attZ069h9Jlkey7G7-d7cb912ccd05.webp",
+      "images/projects/recFSqst4OSCeb4mj-attY6jqF1qlopZU16-3c4b5cf815d3.webp",
+      "images/projects/recFSqst4OSCeb4mj-attL5ILyVPWor4hsA-073428e98535.webp",
+      "images/projects/recFSqst4OSCeb4mj-attzu9JMmqQsjBmZH-3120e8842040.webp",
+      "images/projects/recFSqst4OSCeb4mj-attp5Hh04LVVjffmM-13b642418a6f.webp"
+    ],
+    "name": "不鏽鋼桌面、焊接水槽"
+  },
+  {
+    "category": "中彰投",
     "description": "連鎖店中央工廠/台中",
     "id": "rectcjFB2O9kV3UKO",
     "images": [
